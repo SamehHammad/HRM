@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light theme colors - green, quiet, valid HSL */
+  --background: 0 0% 98%;
+  --foreground: 222.2 47.4% 11.2%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 47.4% 11.2%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 47.4% 11.2%;
+  --primary: 142.1 70.6% 45.3%; /* emerald-500 */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 210 40% 96.1%;
+  --accent-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 142.1 70.6% 45.3%;
+  --success: 142.1 70.6% 45.3%;
+  --warning: 38 92% 50%;
+  --info: 217.2 91.2% 59.8%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  /* Dark theme colors - deep slate with emerald accents */
+  --background: 222.2 47.4% 7%;
+  --foreground: 210 40% 98%;
+  --card: 215 28% 17%;
+  --card-foreground: 210 40% 98%;
+  --popover: 215 28% 17%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 142.1 70.6% 45.3%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 215 20% 20%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 215 20% 20%;
+  --muted-foreground: 215.4 16.3% 56.9%;
+  --accent: 215 20% 20%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 85.7% 97.3%;
+  --border: 215 20% 22%;
+  --input: 215 20% 22%;
+  --ring: 142.1 70.6% 45.3%;
+  --success: 142.1 70.6% 45.3%;
+  --warning: 38 92% 50%;
+  --info: 217.2 91.2% 59.8%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html[dir="rtl"] {
+    direction: rtl;
+  }
+
+  html[dir="ltr"] {
+    direction: ltr;
+  }
+}
+
+@layer components {
+  .sidebar-item {
+    @apply flex items-center gap-3 px-4 py-3 text-sm text-muted-foreground hover:text-foreground hover:bg-accent rounded-lg transition-colors cursor-pointer;
+  }
+
+  .sidebar-item.active {
+    @apply bg-primary/10 text-primary border-r-2 border-primary;
+  }
+
+  .stat-card {
+    @apply bg-card rounded-xl p-6 border shadow-sm;
+  }
+
+  .chart-container {
+    @apply bg-card rounded-xl p-6 border shadow-sm;
+  }
+}

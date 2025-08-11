@@ -1,0 +1,56 @@
+{
+  "navigation": {
+    "dashboard": "Dashboard",
+    "attendance": "Attendance",
+    "award": "Award",
+    "department": "Department",
+    "employee": "Employee",
+    "leave": "Leave",
+    "loan": "Loan",
+    "noticeBoard": "Notice Board",
+    "payroll": "Payroll",
+    "procurement": "Procurement",
+    "projectManagement": "Project Management",
+    "recruitment": "Recruitment",
+    "reports": "Reports",
+    "rewardPoints": "Reward Points",
+    "setupRules": "Setup Rules",
+    "settings": "Settings",
+    "message": "Message",
+    "taxLaw": "Tax Law",
+    "socialSecurity": "Social Security",
+    "healthInsurance": "Health Insurance",
+    "salaryCalculations": "Salary Calculations",
+    "standardTransactions": "Standard Transactions",
+    "advancedTransactions": "Advanced Transactions",
+    "disciplinaryActions": "Disciplinary Actions",
+    "costCenter": "Cost Center",
+    "reportGenerator": "Report Generator",
+    "timeAndAttendance": "Time and Attendance",
+    "selfService": "Self Service"
+  },
+  "dashboard": {
+    "todayPresents": "Today presents",
+    "todayAbsents": "Today absents",
+    "todayLeave": "Today leave",
+    "positionWiseRecruitment": "Position wise recruitment",
+    "newRecruitment": "New recruitment",
+    "seeAllRequests": "See All Request",
+    "approved": "Approved",
+    "yearly": "Yearly",
+    "cachelear": "Cache clear"
+  },
+  "employee": {
+    "manageInfo": "Manage employee information and records",
+    "add": "Add Employee",
+    "searchPlaceholder": "Search employees...",
+    "managementInterface": "Employee management interface would be implemented here with table, forms, and CRUD operations."
+  },
+  "common": {
+    "admin": "Admin",
+    "reason": "Reason",
+    "date": "Date",
+    "filter": "Filter",
+    "export": "Export"
+  }
+}

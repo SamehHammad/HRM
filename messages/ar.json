@@ -1,0 +1,56 @@
+{
+  "navigation": {
+    "dashboard": "لوحة التحكم",
+    "attendance": "الحضور",
+    "award": "الجوائز",
+    "department": "الأقسام",
+    "employee": "الموظفين",
+    "leave": "الإجازات",
+    "loan": "القروض",
+    "noticeBoard": "لوحة الإعلانات",
+    "payroll": "كشف الراتب",
+    "procurement": "المشتريات",
+    "projectManagement": "إدارة المشاريع",
+    "recruitment": "التوظيف",
+    "reports": "التقارير",
+    "rewardPoints": "نقاط المكافآت",
+    "setupRules": "قواعد الإعداد",
+    "settings": "الإعدادات",
+    "message": "الرسائل",
+    "taxLaw": "قانون الضرائب",
+    "socialSecurity": "الضمان الاجتماعي",
+    "healthInsurance": "التأمين الصحي",
+    "salaryCalculations": "حساب المرتبات",
+    "standardTransactions": "المعاملات القياسية",
+    "advancedTransactions": "المعاملات المتقدمة",
+    "disciplinaryActions": "الإجراءات التأديبية",
+    "costCenter": "مركز التكلفة",
+    "reportGenerator": "مولد التقارير",
+    "timeAndAttendance": "الوقت والحضور",
+    "selfService": "الخدمة الذاتية"
+  },
+  "dashboard": {
+    "todayPresents": "حاضر اليوم",
+    "todayAbsents": "غائب اليوم",
+    "todayLeave": "إجازة اليوم",
+    "positionWiseRecruitment": "التوظيف حسب المنصب",
+    "newRecruitment": "توظيف جديد",
+    "seeAllRequests": "عرض جميع الطلبات",
+    "approved": "موافق عليه",
+    "yearly": "سنوي",
+    "cachelear": "مسح التخزين المؤقت"
+  },
+  "employee": {
+    "manageInfo": "إدارة معلومات وسجلات الموظفين",
+    "add": "إضافة موظف",
+    "searchPlaceholder": "ابحث عن الموظفين...",
+    "managementInterface": "سيتم تنفيذ واجهة إدارة الموظفين هنا مع الجدول والنماذج وعمليات CRUD."
+  },
+  "common": {
+    "admin": "المدير",
+    "reason": "السبب",
+    "date": "التاريخ",
+    "filter": "تصفية",
+    "export": "تصدير"
+  }
+}
