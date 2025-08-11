@@ -38,7 +38,19 @@
     "seeAllRequests": "See All Request",
     "approved": "Approved",
     "yearly": "Yearly",
-    "cachelear": "Cache clear"
+    "cachelear": "Cache clear",
+    "requests": "Requests",
+    "monthly": "Monthly",
+    "weekly": "Weekly",
+    "chartPlaceholder": "Chart visualization would go here"
+  },
+  "common": {
+    "admin": "Admin",
+    "reason": "Reason",
+    "date": "Date",
+    "filter": "Filter",
+    "export": "Export",
+    "logout": "Logout"
   },
   "employee": {
     "manageInfo": "Manage employee information and records",
@@ -46,11 +58,27 @@
     "searchPlaceholder": "Search employees...",
     "managementInterface": "Employee management interface would be implemented here with table, forms, and CRUD operations."
   },
-  "common": {
-    "admin": "Admin",
-    "reason": "Reason",
-    "date": "Date",
-    "filter": "Filter",
-    "export": "Export"
+  "payroll": {
+    "manageSalaries": "Manage employee salaries and payroll processing",
+    "processPayroll": "Process Payroll",
+    "totalPayroll": "Total Payroll",
+    "processed": "Processed",
+    "pending": "Pending",
+    "growth": "Growth",
+    "managementInterface": "Payroll management interface with salary calculations, tax deductions, and payment processing would be implemented here."
+  },
+  "attendance": {
+    "trackAttendance": "Track employee attendance and working hours",
+    "markAttendance": "Mark Attendance",
+    "presentToday": "Present Today",
+    "absentToday": "Absent Today",
+    "lateArrivals": "Late Arrivals",
+    "earlyDepartures": "Early Departures",
+    "managementInterface": "Attendance tracking interface with calendar view, check-in/check-out records, and reporting would be implemented here."
+  },
+  "recruitment": {
+    "testCandid": "Test Candid",
+    "chMonalisa": "Ch. Monalisa",
+    "mohmedAfif": "Mohmed Afif"
   }
 }

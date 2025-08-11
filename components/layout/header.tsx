@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useTheme } from "next-themes";
-import { useRouter, usePathname } from "next/navigation";
+import { useRouter, usePathname } from "@/i18n/navigation";
 import {
   Menu,
   Sun,
@@ -38,8 +38,7 @@ export function Header({ onMenuClick }: HeaderProps) {
 
   const switchLanguage = () => {
     const newLocale = locale === "en" ? "ar" : "en";
-    const path = pathname.replace(`/${locale}`, `/${newLocale}`);
-    router.push(path);
+    router.replace(pathname, { locale: newLocale });
   };
 
   return (
@@ -109,7 +108,7 @@ export function Header({ onMenuClick }: HeaderProps) {
             <DropdownMenuSeparator />
             <DropdownMenuItem>
               <LogOut className="mr-2 h-4 w-4" />
-              <span>Logout</span>
+              <span>{t("common.logout")}</span>
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>

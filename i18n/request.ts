@@ -1,17 +1,13 @@
 import { getRequestConfig } from "next-intl/server";
 import { routing } from "./routing";
 
-// Allow readonly arrays as well
-const hasLocale = (locales: readonly string[], locale: string): boolean =>
-  locales.includes(locale);
-
 export default getRequestConfig(async ({ requestLocale }) => {
-  // May be undefined, so we provide a fallback
-  const requested = (await requestLocale) ?? routing.defaultLocale;
+  let locale = await requestLocale;
 
-  const locale = hasLocale(routing.locales, requested)
-    ? requested
-    : routing.defaultLocale;
+  // Validate that the incoming locale is valid
+  if (!locale || !routing.locales.includes(locale as any)) {
+    locale = routing.defaultLocale;
+  }
 
   return {
     locale,

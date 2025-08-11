@@ -38,7 +38,19 @@
     "seeAllRequests": "عرض جميع الطلبات",
     "approved": "موافق عليه",
     "yearly": "سنوي",
-    "cachelear": "مسح التخزين المؤقت"
+    "cachelear": "مسح التخزين المؤقت",
+    "requests": "الطلبات",
+    "monthly": "شهري",
+    "weekly": "أسبوعي",
+    "chartPlaceholder": "سيتم عرض الرسم البياني هنا"
+  },
+  "common": {
+    "admin": "المدير",
+    "reason": "السبب",
+    "date": "التاريخ",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "logout": "تسجيل الخروج"
   },
   "employee": {
     "manageInfo": "إدارة معلومات وسجلات الموظفين",
@@ -46,11 +58,27 @@
     "searchPlaceholder": "ابحث عن الموظفين...",
     "managementInterface": "سيتم تنفيذ واجهة إدارة الموظفين هنا مع الجدول والنماذج وعمليات CRUD."
   },
-  "common": {
-    "admin": "المدير",
-    "reason": "السبب",
-    "date": "التاريخ",
-    "filter": "تصفية",
-    "export": "تصدير"
+  "payroll": {
+    "manageSalaries": "إدارة رواتب الموظفين ومعالجة كشف الرواتب",
+    "processPayroll": "معالجة الرواتب",
+    "totalPayroll": "إجمالي الرواتب",
+    "processed": "تمت المعالجة",
+    "pending": "في الانتظار",
+    "growth": "النمو",
+    "managementInterface": "واجهة إدارة الرواتب مع حسابات الرواتب والخصومات الضريبية ومعالجة المدفوعات ستُنفذ هنا."
+  },
+  "attendance": {
+    "trackAttendance": "تتبع حضور الموظفين وساعات العمل",
+    "markAttendance": "تسجيل الحضور",
+    "presentToday": "حاضر اليوم",
+    "absentToday": "غائب اليوم",
+    "lateArrivals": "الوصول المتأخر",
+    "earlyDepartures": "المغادرة المبكرة",
+    "managementInterface": "واجهة تتبع الحضور مع عرض التقويم وسجلات تسجيل الدخول/الخروج والتقارير ستُنفذ هنا."
+  },
+  "recruitment": {
+    "testCandid": "تست كانديد",
+    "chMonalisa": "تش. موناليزا",
+    "mohmedAfif": "محمد عفيف"
   }
 }

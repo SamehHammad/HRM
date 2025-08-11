@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useLocale } from "next-intl";
 import { Header } from "@/components/layout/header";
 import { Sidebar } from "@/components/layout/sidebar";
@@ -13,6 +13,14 @@ export default function LocaleLayout({
 }) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const locale = useLocale();
+
+  useEffect(() => {
+    const dir = locale === "ar" ? "rtl" : "ltr";
+    if (document?.documentElement) {
+      document.documentElement.setAttribute("dir", dir);
+      document.documentElement.setAttribute("lang", locale);
+    }
+  }, [locale]);
 
   return (
     <div className="min-h-screen bg-background">

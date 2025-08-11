@@ -1,4 +1,4 @@
-// middleware.js
+// middleware.js - Fixed version
 import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
 import { NextResponse } from "next/server";
@@ -8,15 +8,12 @@ const intlMiddleware = createMiddleware(routing);
 async function decodeToken(token) {
   try {
     if (!token) return null;
-
-    // Verify and decode the JWT token
     const secret = new TextEncoder().encode(process.env.JWT_SECRET);
     const { payload } = await jwtVerify(token, secret);
-
     return {
       id: payload.id,
       email: payload.email,
-      role: payload.role || "user", // Default to 'user' if role not specified
+      role: payload.role || "user",
     };
   } catch (error) {
     console.error("Token verification failed:", error);
@@ -26,6 +23,8 @@ async function decodeToken(token) {
 
 async function withAuth(request) {
   try {
+    // Your auth logic here if needed
+    return null; // Return null if no auth redirect needed
   } catch (error) {
     console.error("Auth middleware error:", error);
     return NextResponse.json(

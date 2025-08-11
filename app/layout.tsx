@@ -15,8 +15,9 @@ export default async function RootLayout(props: {
 
   const messages = await getMessages();
   const isRTL = locale === "ar";
+
   return (
-    <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
+    <html lang={locale} dir={isRTL ? "rtl" : "ltr"}>
       <body className="antialiased">
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider
@@ -24,6 +25,8 @@ export default async function RootLayout(props: {
             defaultTheme="light"
             enableSystem
             disableTransitionOnChange
+            storageKey="theme"
+            enableColorScheme={false}
           >
             {children}
           </ThemeProvider>
